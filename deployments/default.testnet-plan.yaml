@@ -1,0 +1,18 @@
+---
+id: 0
+name: Testnet deployment
+network: testnet
+stacks-node: "https://api.testnet.hiro.so"
+bitcoin-node: "http://blockstack:blockstacksystem@bitcoind.testnet.stacks.co:18332"
+plan:
+  batches:
+    - id: 0
+      transactions:
+        - contract-publish:
+            contract-name: DigitalIdentityVault
+            expected-sender: ST18B2STAW69TDRNAAS47PQ7VEHETRPTJ7W1HV275
+            cost: 49140
+            path: "contracts\\DigitalIdentityVault.clar"
+            anchor-block-only: true
+            clarity-version: 3
+      epoch: "3.2"
